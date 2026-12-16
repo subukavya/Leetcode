@@ -10,5 +10,7 @@ class Solution {
             rem=0;}
             }
             return total>=0?start:-1;
+    
+
     }
 }
